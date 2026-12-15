@@ -27,6 +27,7 @@ The core contract is simple:
 - [[Architecture]] — components and data flow
 - [[Safety]] — autonomy limits and operating rules
 - [[History]] — project origin and development milestones
+- [[Research-Note]] — why Lisp and what this laboratory branch tests
 
 ## Source documentation
 
